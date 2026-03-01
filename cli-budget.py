@@ -4,6 +4,7 @@ from pathlib import Path
 from tabulate import tabulate
 from add import add
 from view import view
+from report import report
 
 file_path = Path("data.csv").exists()
 
@@ -23,3 +24,5 @@ if sys.argv[1] == "add":
 if sys.argv[1] == "view":
     view()
 
+if sys.argv[1] == "report":
+    report()

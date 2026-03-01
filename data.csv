@@ -1,4 +1,5 @@
 Date,Description,Category,Subcategory,Type,Amount
-2026-03-01,Rent,Housing,Rent / Mortgage,Expense,1450
-2026-03-01,Groceries,Food,Groceries,Expense,$100
-2026-03-01,idk,idk,idk,idk,$idk
+2026-03-01,Rent,Housing,Rent / Mortgage,expense,$1450
+2026-03-01,Food Basics Shopping,Food,Groceries,Expense,$100
+2026-03-01,Uber eats,Food,Eating out,expense,$30
+2026-03-05,Paycheque,EllisDon Pay,Paycheque,income,$900
