@@ -26,7 +26,7 @@ def report():
             # for monthly net expenses
                     if i_or_e.lower() in net:
                         net[i_or_e.lower()] = net[i_or_e.lower()] + amount
-                        net["net"] = (f"${net["income"] - net["expense"]}")
+                        net["net"] = f"${net["income"] - net["expense"]: .2f}"
 
             # for monthly category breakdown
                     if i_or_e.lower().strip() == "expense":
